@@ -8,5 +8,13 @@ pipeline {
         stage('Test') {
             steps { junit 'target/surefire-reports/*.xml' }
         }
+        post {
+                always {
+                    allure includeProperties: false,
+                           jdk: '',
+                           results: [[path: 'build/allure-results']]
+                }
+            }
+        }
     }
-}   
+}
