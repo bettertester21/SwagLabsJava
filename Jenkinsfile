@@ -4,30 +4,34 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/bettertester21/SwagLabsJava.git'
+                git branch: 'main' , url: 'https://github.com/bettertester21/SwagLabsJava.git'
             }
         }
 
         stage('Build') {
             steps {
-                sh 'mvn clean compile'  // Compiles the project
+                sh 'mvn clean install'  
             }
         }
 
         stage('Run Tests') {
             steps {
-                sh 'mvn test'  // Runs TestNG test scripts
+                sh 'mvn test'  
             }
         }
 
-        stage('Post-Processing') {
-            steps {
-
-                    allure includeProperties: false,
-                           jdk: '',
-                           results: [[path: 'build/allure-results']]
-                }
-          
-            }
+        stage('reports') {
+    steps {
+    script {
+            allure([
+                    includeProperties: false,
+                    jdk: '',
+                    properties: [],
+                    reportBuildPolicy: 'ALWAYS',
+                    results: [[path: 'target/allure-results']]
+            ])
+    }
+    }
+}
         }
     }
