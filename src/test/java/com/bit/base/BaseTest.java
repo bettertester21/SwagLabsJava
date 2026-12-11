@@ -1,12 +1,16 @@
 package com.bit.base;
 
+import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.time.Duration;
 import java.util.Properties;
-import java.util.logging.Logger;
+//import java.util.logging.Logger;
 
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+import org.apache.logging.log4j.core.LoggerContext;
 import org.openqa.selenium.Platform;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -25,7 +29,8 @@ public class BaseTest {
     protected Properties config = new Properties();
     public FileInputStream fis = null;
     //    protected static Logger log;
-    public static final Logger log = Logger.getLogger(BaseTest.class.getName());
+//    public static final Logger log = Logger.getLogger(BaseTest.class.getName());
+    public static final Logger log = LogManager.getLogger(BaseTest.class.getName());
     // protected static String browser, appUrl;
     // protected String userDir = System.getProperty("user.dir");
     // public String path = userDir + "/src/test/resources/testdata/Testdata.xlsx";
@@ -43,6 +48,9 @@ public class BaseTest {
 
         userDir = System.getProperty("user.dir");
         path = userDir + "/src/test/resources/testdata/Testdata.xlsx";
+        File file = new File(userDir + "/src/test/resources/configs/log4j2.xml");
+        LoggerContext context = (LoggerContext) LogManager.getContext(false);
+        context.setConfigLocation(file.toURI());
 
         excel = new ExcelReader(path);
         if (driver == null) {

@@ -1,0 +1,6 @@
+
+
+Jenkins Pipelines
+Complete Jenkins Pipeline Tutorial | Jenkinsfile explained | KodeKloud
+https://youtu.be/EzgCoOQvOf0
+
