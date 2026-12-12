@@ -100,6 +100,7 @@ public class BaseTest {
                         break;
                     default:
                         log.info("Please select valid browser!\n");
+                        driver = new ChromeDriver(options);
                         break;
                 }
 

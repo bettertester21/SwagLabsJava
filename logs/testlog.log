@@ -60,3 +60,242 @@ Session ID: 59360997d86423c92c6b66c144cecb98
 2026-12-11 09:44:51,727 [main] [[32mINFO [m] com.bit.base.BaseTest:124:BaseTest.java - In start of the tearDown()
 2026-12-11 09:44:51,870 [main] [[32mINFO [m] com.bit.base.BaseTest:127:BaseTest.java - Browser is closed!
 2026-12-11 09:44:51,871 [main] [[32mINFO [m] com.bit.base.BaseTest:129:BaseTest.java - In end of the tearDown()
+2026-12-12 07:15:15,752 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:15:15,776 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:15:17,218 [main] [[32mINFO [m] com.bit.base.BaseTest:65:BaseTest.java - Config file is loaded!
+2026-12-12 07:15:17,225 [main] [[32mINFO [m] com.bit.base.BaseTest:73:BaseTest.java - Browser: CHROME
+2026-12-12 07:15:17,231 [main] [[32mINFO [m] com.bit.base.BaseTest:75:BaseTest.java - appUrl: https://www.saucedemo.com/
+2026-12-12 07:15:17,287 [main] [[32mINFO [m] com.bit.base.BaseTest:102:BaseTest.java - Please select valid browser!
+
+2026-12-12 07:15:17,301 [main] [[32mINFO [m] com.bit.base.BaseTest:111:BaseTest.java - Chrome browser is loaded!
+2026-12-12 07:15:18,179 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:15:18,186 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:23:11,272 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:23:11,289 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:23:12,602 [main] [[32mINFO [m] com.bit.base.BaseTest:65:BaseTest.java - Config file is loaded!
+2026-12-12 07:23:12,604 [main] [[32mINFO [m] com.bit.base.BaseTest:73:BaseTest.java - Browser: CHROME
+2026-12-12 07:23:12,606 [main] [[32mINFO [m] com.bit.base.BaseTest:75:BaseTest.java - appUrl: https://www.saucedemo.com/
+2026-12-12 07:23:12,633 [main] [[32mINFO [m] com.bit.base.BaseTest:102:BaseTest.java - Please select valid browser!
+
+2026-12-12 07:23:12,645 [main] [[32mINFO [m] com.bit.base.BaseTest:111:BaseTest.java - Chrome browser is loaded!
+2026-12-12 07:23:13,044 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:23:13,047 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:28:43,841 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:28:43,854 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:28:45,054 [main] [[32mINFO [m] com.bit.base.BaseTest:65:BaseTest.java - Config file is loaded!
+2026-12-12 07:28:45,057 [main] [[32mINFO [m] com.bit.base.BaseTest:73:BaseTest.java - Browser: CHROME
+2026-12-12 07:28:45,058 [main] [[32mINFO [m] com.bit.base.BaseTest:75:BaseTest.java - appUrl: https://www.saucedemo.com/
+2026-12-12 07:28:45,079 [main] [[32mINFO [m] com.bit.base.BaseTest:102:BaseTest.java - Please select valid browser!
+
+2026-12-12 07:28:45,090 [main] [[32mINFO [m] com.bit.base.BaseTest:111:BaseTest.java - Chrome browser is loaded!
+2026-12-12 07:28:45,426 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:28:45,429 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:31:42,678 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:31:42,692 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:31:43,513 [main] [[32mINFO [m] com.bit.base.BaseTest:65:BaseTest.java - Config file is loaded!
+2026-12-12 07:31:43,514 [main] [[32mINFO [m] com.bit.base.BaseTest:73:BaseTest.java - Browser: CHROME
+2026-12-12 07:31:43,515 [main] [[32mINFO [m] com.bit.base.BaseTest:75:BaseTest.java - appUrl: https://www.saucedemo.com/
+2026-12-12 07:31:43,529 [main] [[32mINFO [m] com.bit.base.BaseTest:102:BaseTest.java - Please select valid browser!
+
+2026-12-12 07:31:43,533 [main] [[32mINFO [m] com.bit.base.BaseTest:111:BaseTest.java - Chrome browser is loaded!
+2026-12-12 07:31:43,774 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:31:43,777 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:34:39,320 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:34:39,333 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:34:40,029 [main] [[32mINFO [m] com.bit.base.BaseTest:65:BaseTest.java - Config file is loaded!
+2026-12-12 07:34:40,030 [main] [[32mINFO [m] com.bit.base.BaseTest:73:BaseTest.java - Browser: CHROME
+2026-12-12 07:34:40,031 [main] [[32mINFO [m] com.bit.base.BaseTest:75:BaseTest.java - appUrl: https://www.saucedemo.com/
+2026-12-12 07:34:40,047 [main] [[32mINFO [m] com.bit.base.BaseTest:102:BaseTest.java - Please select valid browser!
+
+2026-12-12 07:34:40,055 [main] [[32mINFO [m] com.bit.base.BaseTest:111:BaseTest.java - Chrome browser is loaded!
+2026-12-12 07:34:40,301 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:34:40,303 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:38:43,447 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:38:43,461 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:38:44,281 [main] [[32mINFO [m] com.bit.base.BaseTest:65:BaseTest.java - Config file is loaded!
+2026-12-12 07:38:44,282 [main] [[32mINFO [m] com.bit.base.BaseTest:73:BaseTest.java - Browser: CHROME
+2026-12-12 07:38:44,283 [main] [[32mINFO [m] com.bit.base.BaseTest:75:BaseTest.java - appUrl: https://www.saucedemo.com/
+2026-12-12 07:38:44,294 [main] [[32mINFO [m] com.bit.base.BaseTest:102:BaseTest.java - Please select valid browser!
+
+2026-12-12 07:38:53,402 [main] [[32mINFO [m] com.bit.base.BaseTest:112:BaseTest.java - Chrome browser is loaded!
+2026-12-12 07:38:54,167 [main] [[32mINFO [m] com.bit.base.BaseTest:120:BaseTest.java - In end of the setUp()
+2026-12-12 07:38:54,237 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:38:54,240 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:38:54,386 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:38:54,394 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:38:54,396 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:38:54,436 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:38:54,437 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: standard_user and password is: secret_sauce
+2026-12-12 07:38:54,871 [main] [[32mINFO [m] com.bit.base.BaseTest:44:TestUtil.java - screenshotName: Img_20261212073854.jpg
+2026-12-12 07:38:54,894 [main] [[32mINFO [m] com.bit.base.BaseTest:41:TestConfiguration.java - In end of the loginTest()
+2026-12-12 07:38:55,024 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:38:55,035 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:38:55,036 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:38:55,068 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:38:55,069 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: locked_out_user and password is: secret_sauce
+2026-12-12 07:38:55,105 [main] [[32mINFO [m] com.bit.base.BaseTest:45:TestConfiguration.java - Exception message is: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='user-name']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3d52f417857b7aa831767b71cd36fbd2, findElement {value=//*[@id='user-name'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Balaji\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54362}, goog:processID: 24084, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54362/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3d52f417857b7aa831767b71cd36fbd2
+2026-12-12 07:38:55,117 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:38:55,126 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:38:55,128 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:38:55,175 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:38:55,175 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: problem_user and password is: secret_sauce
+2026-12-12 07:38:55,201 [main] [[32mINFO [m] com.bit.base.BaseTest:45:TestConfiguration.java - Exception message is: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='user-name']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3d52f417857b7aa831767b71cd36fbd2, findElement {value=//*[@id='user-name'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Balaji\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54362}, goog:processID: 24084, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54362/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3d52f417857b7aa831767b71cd36fbd2
+2026-12-12 07:38:55,211 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:38:55,221 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:38:55,223 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:38:55,286 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:38:55,287 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: performance_glitch_user and password is: secret_sauce
+2026-12-12 07:38:55,301 [main] [[32mINFO [m] com.bit.base.BaseTest:45:TestConfiguration.java - Exception message is: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='user-name']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3d52f417857b7aa831767b71cd36fbd2, findElement {value=//*[@id='user-name'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Balaji\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54362}, goog:processID: 24084, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54362/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3d52f417857b7aa831767b71cd36fbd2
+2026-12-12 07:38:55,341 [main] [[32mINFO [m] com.bit.base.BaseTest:125:BaseTest.java - In start of the tearDown()
+2026-12-12 07:38:55,549 [main] [[32mINFO [m] com.bit.base.BaseTest:128:BaseTest.java - Browser is closed!
+2026-12-12 07:38:55,550 [main] [[32mINFO [m] com.bit.base.BaseTest:130:BaseTest.java - In end of the tearDown()
+2026-12-12 07:39:43,600 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:39:43,620 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:39:44,721 [main] [[32mINFO [m] com.bit.base.BaseTest:65:BaseTest.java - Config file is loaded!
+2026-12-12 07:39:44,722 [main] [[32mINFO [m] com.bit.base.BaseTest:73:BaseTest.java - Browser: CHROME
+2026-12-12 07:39:44,723 [main] [[32mINFO [m] com.bit.base.BaseTest:75:BaseTest.java - appUrl: https://www.saucedemo.com/
+2026-12-12 07:39:44,735 [main] [[32mINFO [m] com.bit.base.BaseTest:102:BaseTest.java - Please select valid browser!
+
+2026-12-12 07:39:50,872 [main] [[32mINFO [m] com.bit.base.BaseTest:112:BaseTest.java - Chrome browser is loaded!
+2026-12-12 07:39:51,588 [main] [[32mINFO [m] com.bit.base.BaseTest:120:BaseTest.java - In end of the setUp()
+2026-12-12 07:39:51,789 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:39:51,793 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:39:52,056 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:39:52,079 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:39:52,085 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:39:52,213 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:39:52,213 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: standard_user and password is: secret_sauce
+2026-12-12 07:39:53,342 [main] [[32mINFO [m] com.bit.base.BaseTest:44:TestUtil.java - screenshotName: Img_20261212073953.jpg
+2026-12-12 07:39:53,393 [main] [[32mINFO [m] com.bit.base.BaseTest:41:TestConfiguration.java - In end of the loginTest()
+2026-12-12 07:39:53,789 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:39:53,810 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:39:53,816 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:39:53,926 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:39:53,926 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: locked_out_user and password is: secret_sauce
+2026-12-12 07:39:53,976 [main] [[32mINFO [m] com.bit.base.BaseTest:45:TestConfiguration.java - Exception message is: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='user-name']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f466f17b13e688f8bdff19d51312c38, findElement {value=//*[@id='user-name'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Balaji\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62474}, goog:processID: 12892, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62474/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f466f17b13e688f8bdff19d51312c38
+2026-12-12 07:39:53,999 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:39:54,031 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:39:54,035 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:39:54,214 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:39:54,214 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: problem_user and password is: secret_sauce
+2026-12-12 07:39:54,230 [main] [[32mINFO [m] com.bit.base.BaseTest:45:TestConfiguration.java - Exception message is: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='user-name']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f466f17b13e688f8bdff19d51312c38, findElement {value=//*[@id='user-name'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Balaji\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62474}, goog:processID: 12892, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62474/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f466f17b13e688f8bdff19d51312c38
+2026-12-12 07:39:54,245 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:39:54,263 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:39:54,267 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:39:54,389 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:39:54,391 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: performance_glitch_user and password is: secret_sauce
+2026-12-12 07:39:54,427 [main] [[32mINFO [m] com.bit.base.BaseTest:45:TestConfiguration.java - Exception message is: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='user-name']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6f466f17b13e688f8bdff19d51312c38, findElement {value=//*[@id='user-name'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Balaji\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62474}, goog:processID: 12892, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62474/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6f466f17b13e688f8bdff19d51312c38
+2026-12-12 07:39:54,486 [main] [[32mINFO [m] com.bit.base.BaseTest:125:BaseTest.java - In start of the tearDown()
+2026-12-12 07:39:54,911 [main] [[32mINFO [m] com.bit.base.BaseTest:128:BaseTest.java - Browser is closed!
+2026-12-12 07:39:54,911 [main] [[32mINFO [m] com.bit.base.BaseTest:130:BaseTest.java - In end of the tearDown()
+2026-12-12 07:40:56,257 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:40:56,276 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:40:57,430 [main] [[32mINFO [m] com.bit.base.BaseTest:65:BaseTest.java - Config file is loaded!
+2026-12-12 07:40:57,431 [main] [[32mINFO [m] com.bit.base.BaseTest:73:BaseTest.java - Browser: CHROME
+2026-12-12 07:40:57,432 [main] [[32mINFO [m] com.bit.base.BaseTest:75:BaseTest.java - appUrl: https://www.saucedemo.com/
+2026-12-12 07:40:57,450 [main] [[32mINFO [m] com.bit.base.BaseTest:102:BaseTest.java - Please select valid browser!
+
+2026-12-12 07:41:01,079 [main] [[32mINFO [m] com.bit.base.BaseTest:112:BaseTest.java - Chrome browser is loaded!
+2026-12-12 07:41:01,703 [main] [[32mINFO [m] com.bit.base.BaseTest:120:BaseTest.java - In end of the setUp()
+2026-12-12 07:41:01,801 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:41:01,803 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:41:01,958 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:41:01,969 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:41:01,972 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:41:02,029 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:41:02,030 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: standard_user and password is: secret_sauce
+2026-12-12 07:41:02,598 [main] [[32mINFO [m] com.bit.base.BaseTest:44:TestUtil.java - screenshotName: Img_20261212074102.jpg
+2026-12-12 07:41:02,630 [main] [[32mINFO [m] com.bit.base.BaseTest:41:TestConfiguration.java - In end of the loginTest()
+2026-12-12 07:41:02,754 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:41:02,767 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:41:02,770 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:41:02,815 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:41:02,816 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: locked_out_user and password is: secret_sauce
+2026-12-12 07:41:02,839 [main] [[32mINFO [m] com.bit.base.BaseTest:45:TestConfiguration.java - Exception message is: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='user-name']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27.0.1.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e83f7e0f4de705be20f20665ead9f7ab, findElement {using=xpath, value=//*[@id='user-name']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Balaji\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52139}, goog:processID: 20788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52139/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e83f7e0f4de705be20f20665ead9f7ab
+2026-12-12 07:41:02,854 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:41:02,864 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:41:02,868 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:41:02,920 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:41:02,921 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: problem_user and password is: secret_sauce
+2026-12-12 07:41:02,953 [main] [[32mINFO [m] com.bit.base.BaseTest:45:TestConfiguration.java - Exception message is: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='user-name']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27.0.1.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e83f7e0f4de705be20f20665ead9f7ab, findElement {using=xpath, value=//*[@id='user-name']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Balaji\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52139}, goog:processID: 20788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52139/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e83f7e0f4de705be20f20665ead9f7ab
+2026-12-12 07:41:02,964 [main] [[32mINFO [m] com.bit.base.BaseTest:27:TestConfiguration.java - In validate Basic Test Configuration test
+2026-12-12 07:41:02,977 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-12 07:41:02,979 [main] [[36mDEBUG[m] org.apache.poi.openxml4j.opc.PackageRelationshipCollection:307:PackageRelationshipCollection.java - Parsing relationship: /_rels/.rels
+2026-12-12 07:41:03,063 [main] [[32mINFO [m] com.bit.base.BaseTest:34:TestConfiguration.java - Page title is: Swag Labs
+2026-12-12 07:41:03,064 [main] [[32mINFO [m] com.bit.base.BaseTest:35:TestConfiguration.java - Username: performance_glitch_user and password is: secret_sauce
+2026-12-12 07:41:03,083 [main] [[32mINFO [m] com.bit.base.BaseTest:45:TestConfiguration.java - Exception message is: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='user-name']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27.0.1.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e83f7e0f4de705be20f20665ead9f7ab, findElement {using=xpath, value=//*[@id='user-name']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Balaji\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52139}, goog:processID: 20788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52139/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e83f7e0f4de705be20f20665ead9f7ab
+2026-12-12 07:41:03,162 [main] [[32mINFO [m] com.bit.base.BaseTest:125:BaseTest.java - In start of the tearDown()
+2026-12-12 07:41:03,636 [main] [[32mINFO [m] com.bit.base.BaseTest:128:BaseTest.java - Browser is closed!
+2026-12-12 07:41:03,636 [main] [[32mINFO [m] com.bit.base.BaseTest:130:BaseTest.java - In end of the tearDown()
